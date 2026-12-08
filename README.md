@@ -85,3 +85,11 @@ This is an early educational project developed to explore Java programming, grap
 The playlist generator uses predefined song collections rather than external music streaming APIs. The account management functionality is an experimental implementation and is not intended for production use.
 
 The original graphical interface is in Bulgarian.
+
+## Authors
+
+- Blagovesta Dzhendova
+- Victoria Stefanova
+
+This project was developed collaboratively
+as an educational Java application.
